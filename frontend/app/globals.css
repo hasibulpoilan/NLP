@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: 245 247 255;
+  --card: 255 255 255;
+  --text: 17 24 39;
+  --muted: 107 114 128;
+  --accent: 59 130 246;
+}
+
+.dark {
+  --bg: 3 7 18;
+  --card: 17 24 39;
+  --text: 226 232 240;
+  --muted: 148 163 184;
+  --accent: 96 165 250;
+}
+
+body {
+  @apply bg-bg text-text;
+  min-height: 100vh;
+}
+
+.glass-card {
+  @apply rounded-2xl bg-card/85 backdrop-blur-xl border border-white/20 dark:border-slate-700/60 shadow-soft;
+}

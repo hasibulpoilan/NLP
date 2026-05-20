@@ -1,0 +1,20 @@
+{
+  "name": "semantic-similarity-analyzer-backend",
+  "version": "1.0.0",
+  "description": "Express backend for semantic similarity analyzer",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "dev": "nodemon src/server.js",
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "cosine-similarity": "^1.0.0",
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "natural": "^6.12.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}

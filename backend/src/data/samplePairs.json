@@ -1,0 +1,6 @@
+[
+  { "word1": "king", "word2": "queen", "description": "Royal relation" },
+  { "word1": "car", "word2": "vehicle", "description": "Category relation" },
+  { "word1": "apple", "word2": "orange", "description": "Fruit relation" },
+  { "word1": "dog", "word2": "cat", "description": "Animal relation" }
+]
